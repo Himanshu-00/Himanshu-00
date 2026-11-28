@@ -4,8 +4,8 @@
 
 **Data Science @ Monash University**
 
-I build the things most people import — language models, diffusion models,
-and AI that runs on your machine instead of someone else's datacenter.
+Data Science @ Monash University
+Learning how models work by rebuilding them: language models, diffusion models, and AI that runs on device.
 
 <br>
 
