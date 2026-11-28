@@ -66,15 +66,6 @@ On-device inference, native Swift, zero network calls by design.
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [Portfolio](https://github.com/Himanshu-00/Portfolio)
-
-Personal site, built in TypeScript and Tailwind, pulling live
-project data straight from the GitHub API.
-
-**[himanshu80.netlify.app →](https://himanshu80.netlify.app)**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 </td>
 </tr>
