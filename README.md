@@ -1,38 +1,23 @@
-<h1 align="left">Himanshu Vinchurkar 👋</h1>
+# Himanshu Vinchurkar
 
-## About Me
-I am a passionate and results-driven **Software Developer** specializing in **Artificial Intelligence (AI)**, **Machine Learning (ML)**, and **Generative AI**. With a solid foundation in **Python**, I continuously explore innovative technologies to develop intelligent solutions that push the boundaries of what's possible in tech. My goal is to create impactful applications that leverage advanced algorithms and data-driven insights, enhancing both the functionality and user experience.
+Data Science @ Monash. I build AI tools that run on the device
+rather than in someone else's datacenter.
 
-I am currently focused on expanding my expertise in areas such as **Natural Language Processing (NLP)**, **Deep Learning**, and **AI-driven solutions**. By combining my knowledge of **data structures and algorithms** with the power of modern machine learning frameworks, I aim to create scalable, efficient, and cutting-edge applications.
+**Working with:** Python, PyTorch, Swift, C++, TypeScript
 
-Whether it's building intelligent systems, developing generative models, or refining the latest AI techniques, I am deeply committed to staying at the forefront of AI/ML technologies to deliver high-quality results.
+## Projects
 
-## 📚 My Objective
-I aspire to create impactful solutions that seamlessly integrate cutting-edge technologies, enhancing both functionality and user experience.
+**[PIP](link)** — A macOS assistant that lives in the notch and answers
+questions about your local files. Nothing leaves the machine.
+*Swift, on-device inference*
 
+**[stable-diffusion-pytorch](link)** — Stable Diffusion implemented from
+scratch in PyTorch — [say what you built: UNet, CLIP encoder, DDPM
+sampler, whichever is true]. Written to understand the architecture
+end to end rather than call a library.
+*Python, PyTorch*
 
-## 🛠️ Languages & Tools:
-Below are the technologies I work with:
+**[HealthCare](link)** — [One line: what it does and for whom.]
+*Swift, iOS*
 
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) 
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-
-
-
-
-## 🚀 Featured Projects:
-Feel free to explore the projects I've worked on. They reflect my skills in building applications, improving functionality, and implementing innovative solutions in the domains of **AI**, and **Machine Learning**.
+[email] · [portfolio] · [LinkedIn]
