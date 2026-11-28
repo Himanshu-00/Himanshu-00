@@ -43,8 +43,4 @@ Personal site pulling live project data from the GitHub API.
 
 ---
 
-## Currently
-
-Going deeper on the maths behind transformers and diffusion, and pushing more inference on device, where latency and privacy improve together.
-
-Open to **2027 internships** in machine learning, data science and applied AI.
+Open to **2027 internships** in machine learning, data science or Software Engineering.
