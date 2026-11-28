@@ -15,6 +15,10 @@ diffusion models, and AI that runs on device.
 
 ## Projects
 
+**[PIP](https://github.com/Himanshu-00/PIP)** — Swift, macOS
+
+A macOS assistant that lives in the notch and answers questions about your local files. On-device inference, no network calls by design.
+
 **[gpt2-from-scratch-pytorch](https://github.com/Himanshu-00/gpt2-from-scratch-pytorch)** — Python, PyTorch
 
 A working GPT-2 built up layer by layer in PyTorch: attention, transformer blocks, training loop. Built to understand the architecture from the inside rather than to call it from a library.
@@ -23,13 +27,7 @@ A working GPT-2 built up layer by layer in PyTorch: attention, transformer block
 
 Latent diffusion assembled piece by piece in PyTorch. Far less mysterious once you've stepped through the denoiser yourself.
 
-**[PIP](https://github.com/Himanshu-00/PIP)** — Swift, macOS
 
-A macOS assistant that lives in the notch and answers questions about your local files. On-device inference, no network calls by design.
-
-**[Portfolio](https://himanshu80.netlify.app)** — TypeScript, Tailwind
-
-Personal site pulling live project data from the GitHub API.
 
 ---
 
