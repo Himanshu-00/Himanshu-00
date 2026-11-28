@@ -18,6 +18,13 @@ diffusion models, and AI that runs on device.
 
 ## Projects
 
+### [PIP](https://github.com/Himanshu-00/PIP)
+
+A macOS assistant that lives in the notch and answers questions about your local files. On-device inference, no network calls by design.
+
+![Swift](https://img.shields.io/badge/Swift-1F2937?style=flat-square&logo=swift&logoColor=F05138)
+![macOS](https://img.shields.io/badge/macOS-1F2937?style=flat-square&logo=apple&logoColor=white)
+
 ### [gpt2-from-scratch-pytorch](https://github.com/Himanshu-00/gpt2-from-scratch-pytorch)
 
 A working GPT-2 built up layer by layer in PyTorch: attention, transformer blocks, training loop. Built to understand the architecture from the inside rather than to call it from a library.
@@ -32,19 +39,7 @@ Latent diffusion assembled piece by piece in PyTorch. Far less mysterious once y
 ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=3776AB)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 
-### [PIP](https://github.com/Himanshu-00/PIP)
 
-A macOS assistant that lives in the notch and answers questions about your local files. On-device inference, no network calls by design.
-
-![Swift](https://img.shields.io/badge/Swift-1F2937?style=flat-square&logo=swift&logoColor=F05138)
-![macOS](https://img.shields.io/badge/macOS-1F2937?style=flat-square&logo=apple&logoColor=white)
-
-### [Portfolio](https://himanshu80.netlify.app)
-
-Personal site pulling live project data from the GitHub API.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6)
-![Tailwind](https://img.shields.io/badge/Tailwind-1F2937?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 
 <br>
 
